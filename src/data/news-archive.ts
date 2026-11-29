@@ -16,6 +16,15 @@ export const newsArchive: NewsYear[] = [
   {
     year: 2026,
     articles: [
+      {
+        id: "examens-november-2026",
+        title: "Examens November 2026, 11 judoka's geslaagd!",
+        content:
+          "Op woensdag 18 en vrijdag 20 november hadden elf judoka's van ons examen, allemaal geslaagd:\n\n\u26aa 3x Witte band\n\U0001f7e1 5x Gele slip\n\U0001f7e1 2x Gele band\n\U0001f7e0 1x Oranje slip\n\nGa zo door, we zijn trots op ze. Volgende halt: de zwarte band.\n\nGefeliciteerd allemaal! \U0001f389",
+        date: "2026-11-20",
+        imageUrl: "/instagram/202611/elf-geslaagden-examens-nov2026.webp",
+      },
+
 
       {
         id: "documentaire-de-zachte-weg",

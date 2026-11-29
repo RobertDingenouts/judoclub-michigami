@@ -40,6 +40,8 @@ export const galleryData: GalleryAlbum[] = [
     order: 1,
     images: [
 
+      { src: "/instagram/202611/elf-geslaagden-examens-nov2026.webp", caption: "Examens november 2026 — elf judoka's, allemaal geslaagd! \ud83c\udf89", fullSrc: "/instagram/202611/elf-geslaagden-examens-nov2026.webp" },
+      { src: "/instagram/202611/marina-witte-band-examen-nov2026.webp", caption: "Marina geslaagd voor de witte band \ud83e\udd2e", fullSrc: "/instagram/202611/marina-witte-band-examen-nov2026.webp" },
       { src: "/instagram/202610/jubileum-actie-rook.webp", caption: "Jubileumtoernooi — opening in de schijnwerpers", fullSrc: "/instagram/202610/jubileum-actie-rook.webp" },
       { src: "/instagram/202610/jubileum-twee-judoka-rook.webp", caption: "Jubileumtoernooi — twee judoka in de schijnwerpers", fullSrc: "/instagram/202610/jubileum-twee-judoka-rook.webp" },
       { src: "/instagram/202610/jubileum-trofee.webp", caption: "Jubileumtoernooi — de trofee", fullSrc: "/instagram/202610/jubileum-trofee.webp" },
