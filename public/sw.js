@@ -1,5 +1,5 @@
 /* PWA Service Worker — Judoclub Michigami */
-const CACHE_NAME = "michigami-v226-20261129";
+const CACHE_NAME = "michigami-v227-20261129";
 
 // Assets to pre-cache on install (critical for offline)
 const PRECACHE_URLS = [
