@@ -18,9 +18,9 @@ export const newsArchive: NewsYear[] = [
     articles: [
       {
         id: "examens-november-2026",
-        title: "Examens November 2026, 11 judoka's geslaagd!",
+        title: "🥋 Examens van november: elf judoka's, allemaal geslaagd!",
         content:
-          "Op woensdag 18 en vrijdag 20 november hadden elf judoka's van ons examen, allemaal geslaagd:\n\n⚪ 3x Witte band\n🟡 5x Gele slip\n🟡 2x Gele band\n🟠 1x Oranje slip\n\nGa zo door, we zijn trots op ze. De volgende slip is alweer in zicht.\n\nGefeliciteerd allemaal! 🎉",
+          "🥋 Examens van november: elf judoka's, allemaal geslaagd!\n\n⚪ 3x Witte band\n🟡 5x Gele slip\n🟡 2x Gele band\n🟠 1x Oranje slip\n\nOp woensdag 18 en vrijdag 20 november lieten ze zien wat ze kunnen. Ga zo door trots op jullie! Op naar de volgende band of slip 💪\n\nGefeliciteerd allemaal! 🎉",
         date: "2026-11-20",
         imageUrl: "/instagram/202611/elf-geslaagden-examens-nov2026.webp",
       },
