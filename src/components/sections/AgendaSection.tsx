@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useRef } from 'react';
 import { GhostSpot } from '@/components/GhostSpot'
-import { Calendar, Flame, MapPin, Clock, ArrowRight, Ban, Trophy, XCircle, CircleDot } from 'lucide-react';
+import { Calendar, Flame, MapPin, Clock, ArrowRight, Ban, Trophy, XCircle, CircleDot, Gift } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { agendaItems } from '@/data/agenda';
 import { agendaItemFor } from '@/i18n/content';
@@ -75,6 +75,7 @@ function getEmojiIcon(emoji: string, className = "w-5 h-5") {
     case 'medal': return <Trophy className={`${className} text-[#c00000]`} />;
     case 'champagne': return <Trophy className={`${className} text-[#c00000]`} />;
     case 'xmark': return <XCircle className={`${className} text-[#c00000]`} />;
+    case 'gift': return <Gift className={`${className} text-[#c00000]`} />;
     default: return <CircleDot className={`${className} text-[#c00000]`} />;
   }
 }
