@@ -716,6 +716,12 @@ export const DICT_EN: Record<string, string> = {
   'Valbreektechnieken': 'Breakfall techniques',
   'Video': 'Video',
 
+  /* ── WAT IS JUDO — video "wat is judo echt" (dec 2026, Remotion-pijpeline) ── */
+  'Bekijk': 'Watch',
+  'Wat is judo echt?': 'What is judo really?',
+  'Twee minuten film over de zachte weg: waar judo vandaan komt, waarom je eerst leert vallen, en wat de banden en de filosofie erachter echt betekenen.': 'A two-minute film about the gentle way: where judo comes from, why you learn to fall first, and what the belts and the philosophy behind them really mean.',
+  'Je browser ondersteunt geen video.': 'Your browser does not support video.',
+
   /* ── WAT IS JUDO-pagina (okt 2026) ── */
   'Kracht slim gebruiken': 'Using strength wisely',
   'Met zo min mogelijk inspanning het beste resultaat halen. Duwen je tegenstanders? Dan trek je mee — zijn kracht wordt jouw kracht.': 'Getting the best result with the least effort. When your opponent pushes, you pull along — their strength becomes your strength.',

@@ -180,6 +180,29 @@ export function WhatIsJudoSection({ onNavigate }: { onNavigate?: (s: Section) =>
         </div>
       </section>
 
+      {/* ══════════════════ VIDEO — WAT IS JUDO ECHT ══════════════════ */}
+      <section className="waj-chapter" data-chapter>
+        <ChapterHead kanji='映' eyebrow={t('Bekijk')} title={t('Wat is judo echt?')} />
+
+        <div className="waj-reveal waj-card waj-kaku overflow-hidden rounded-2xl p-2 sm:p-3">
+          <video
+            controls
+            preload="metadata"
+            playsInline
+            poster="/video/wat-is-judo-poster.jpg"
+            className="w-full rounded-xl"
+            style={{ aspectRatio: '16 / 9', background: '#000' }}
+          >
+            <source src="/video/wat-is-judo.mp4" type="video/mp4" />
+            {t('Je browser ondersteunt geen video.')}
+          </video>
+        </div>
+
+        <p className="waj-reveal waj-kaku mt-5 max-w-2xl text-sm leading-relaxed sm:text-base" style={{ color: 'var(--wj-ink-soft)' }}>
+          {t('Twee minuten film over de zachte weg: waar judo vandaan komt, waarom je eerst leert vallen, en wat de banden en de filosofie erachter echt betekenen.')}
+        </p>
+      </section>
+
       {/* ══════════════════ HOOFDSTUK 壱 — JUDO IN ÉÉN ADEM ══════════════════ */}
       <section className="waj-chapter" data-chapter>
         <ChapterHead kanji='壱' eyebrow={t('De wortels')} title={t('Judo in één adem')} />
