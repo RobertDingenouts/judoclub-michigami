@@ -17,6 +17,15 @@ export const newsArchive: NewsYear[] = [
     year: 2026,
     articles: [
       {
+        id: "pieten-judo-terugblik-2026",
+        title: "🎅 Terugblik: pieten-judo op 2 en 4 december was een ware happening! 🥋",
+        content:
+          "🎅🥋 Woensdag 2 december en vrijdag 4 december was het zo ver: feestelijk pieten-judo bij allebei de groepen! Bijna elk kind nam iemand mee — een vriendje, een vriendinnetje, een broertje of zusje — en samen op de mat werd er vol voor gegaan.\n\nEr is hard geoefend aan echte judo-piet-vaardigheden: pakjes overgooien, over gladde daken lopen, over schoorstenen springen en rollen, ozosnel rijden en pakjes verdedigen. De instructeurs stonden de hele dag met een glimlach bij jullie, en de ouders keken mee vanaf de kant.\n\nIk ben echt trots op jullie: streng, netjes, altijd een glimlach en onderling zorgvuldig — precies zoals het hoort in een judoclub. Jullie hebben de training van een echte judo-piet voltooid! 👏\n\nDe Sint (die inmiddels weer terug is in Spanje) heeft de dagen vastgelegd in een terugblikvideo: https://judoclubmichigami.nl/video/pieten-judo-terugblik.mp4\n\nNieuwsgierig geworden? Bij de training zijn jullie altijd welkom — blijf net zo leuk judoen! 💪",
+        date: "2026-12-13",
+        imageUrl: "/instagram/202612/pieten-judo-terugblik.webp",
+      },
+
+      {
         id: "examens-november-2026",
         title: "🥋 Examens van november: elf judoka's, allemaal geslaagd!",
         content:
