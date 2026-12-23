@@ -216,9 +216,13 @@ export function MusicPlayerProvider({ children }: { children: React.ReactNode })
   }, [autoplayPending]);
 
   // Houd <audio> in sync als de queue/positie verandert.
+  // Let op: pas laden na user-gesture — dit effect draait ook bij de
+  // autostart-queue op mount en zou anders de mp3 (3 MB) alsnog direct
+  // op het LCP-pad duwen (nov-baseline: LCP 24,9 s).
   useEffect(() => {
     const t = queue[queuePos];
-    if (t && audioRef.current && audioRef.current.src !== window.location.origin + t.src) {
+    const mayLoad = playingRef.current || navigator.userActivation?.hasBeenActive === true;
+    if (t && mayLoad && audioRef.current && audioRef.current.src !== window.location.origin + t.src) {
       loadTrack(t.src, playingRef.current);
     }
   }, [queue, queuePos, loadTrack]);
