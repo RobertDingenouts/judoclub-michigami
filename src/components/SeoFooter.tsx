@@ -88,6 +88,12 @@ export function SeoFooter() {
           {t('Nieuwsgierig? Iedereen mag 3 gratis proeflessen judo volgen, zonder verplichtingen. Kom langs op een trainingsavond of meld je aan via het proeflesformulier op deze website. Judo is een veilige vechtsport en zelfverdedigingssport die balans, discipline en zelfvertrouwen ontwikkelt — geschikt voor jong en oud.')}
         </p>
 
+        <h3 className="font-semibold">{t('Op zoek naar een vechtsport in Steenbergen?')}</h3>
+        <p>
+          {t('Wie in de regio zoekt naar een vechtsport voor kinderen of volwassenen, zit met judo goed: het is een olympische vechtsport zonder slaan en schoppen, waarin vallen de basis is. Lees meer over judo als vechtsport en zelfverdediging op onze vechtsport-pagina.')}{' '}
+          <Link href="/vechtsport" className="font-semibold text-[#a90000] hover:underline">{t('Naar de vechtsport-pagina →')}</Link>
+        </p>
+
         <h3 className="font-semibold">{t('Contributie')}</h3>
         <p>
           {t('€42 per kwartaal (€168 per jaar), eenmalige inschrijfkosten €15 en €15 verzekering per jaar. Lid worden? Schrijf je in via judoclubmichigami.nl/inschrijven.')}

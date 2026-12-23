@@ -34,6 +34,7 @@ Sint-Philipsland, Oud-Gastel, Halsteren, Tholen, Bergen op Zoom, Wouw, Roosendaa
 ## Belangrijkste pagina's
 
 - [Home](https://judoclubmichigami.nl/): club, lestijden, technieken, exameneisen, agenda
+- [Vechtsport](https://judoclubmichigami.nl/vechtsport): judo als vechtsport en zelfverdediging in de regio Steenbergen — incl. verschil met karate/kickboksen, voor kinderen én volwassenen
 - [Inschrijven](https://judoclubmichigami.nl/inschrijven): aanmelden nieuw lid / proefles
 - [Judo Halsteren](https://judoclubmichigami.nl/judo/halsteren)
 - [Judo Tholen](https://judoclubmichigami.nl/judo/tholen)

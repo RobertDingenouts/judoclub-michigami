@@ -135,6 +135,12 @@ export default async function JudoLokaalPage({ params }: Params) {
             wedstrijdjudo draaien. Judo ontwikkelt balans, discipline en zelfvertrouwen — bij ons
             recreatief én prestatiegericht, voor jong en oud.
           </p>
+          <p>
+            <Link href="/vechtsport" className="underline decoration-[#a90000] underline-offset-4">
+              Waarom judo een goede vechtsport is voor leden uit {p.naam} — lees het hier
+            </Link>
+            .
+          </p>
 
           <h2 className="text-xl font-semibold pt-2">Veelgestelde vragen over judo vanuit {p.naam}</h2>
           {faqVoorPlaats(p.naam, p.vossenkuil.min, p.knotwilg.min).map(item => (

@@ -700,6 +700,9 @@ export const DICT_EN: Record<string, string> = {
   'Contributie': 'Membership fees',
   // --- SEO-footer FAQ + lokale regio-links (2026-12-23) ---
   'Judo in de regio': 'Judo in the region',
+  'Op zoek naar een vechtsport in Steenbergen?': 'Looking for a martial art in Steenbergen?',
+  'Wie in de regio zoekt naar een vechtsport voor kinderen of volwassenen, zit met judo goed: het is een olympische vechtsport zonder slaan en schoppen, waarin vallen de basis is. Lees meer over judo als vechtsport en zelfverdediging op onze vechtsport-pagina.': 'Anyone in the region looking for a martial art for children or adults will find judo a great fit: an Olympic martial art without punches or kicks, where falling is the foundation. Read more about judo as a martial art and self-defence on our martial arts page.',
+  'Naar de vechtsport-pagina →': 'Go to the martial arts page →',
   'Veelgestelde vragen over judo in Steenbergen': 'Frequently asked questions about judo in Steenbergen',
   'Judo Halsteren': 'Judo Halsteren',
   'Judo Tholen': 'Judo Tholen',
