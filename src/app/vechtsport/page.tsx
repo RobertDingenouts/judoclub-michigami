@@ -105,7 +105,7 @@ export default function VechtsportPage() {
             Iedereen die in de buurt zoekt naar een vechtsport — voor zichzelf of voor de kinderen —
             vindt bij Judoclub Michigami in Steenbergen een thuisbasis. Vanuit Halsteren, Bergen op Zoom,
             Tholen, Kruisland en Dinteloord ben je in tien tot twintig minuten in een van onze twee
-            sporthallen. Wij zijn geen kickboksstudio of sportschool met contracten: het is een
+            sporthallen. Wij zijn geen sportschool of vechtschool met contracten: het is een
             judovereniging die al meer dan dertig jaar bestaat, met vaste lessen, gediplomeerde
             instructeurs en contributie van €42 per kwartaal.
           </p>
@@ -141,7 +141,9 @@ export default function VechtsportPage() {
             Judo is bij uitstek een zelfverdedigingssport. Je leert je evenwicht niet verliezen, grepen
             breken, afstand houden en veilig vallen als het toch misgaat. Geen trucjes voor in een filmpje,
             maar vaardigheden die je wekelijks test in vrijworpen met een partner die écht meewerkt —
-            onder toezicht van gediplomeerde instructeurs.
+            onder toezicht van gediplomeerde instructeurs. Wie in de regio zoekt naar zelfverdedigingslessen
+            voor kinderen of volwassenen, kan daarom het beste gewoon drie keer gratis komen
+            meetrainen: zo voel je meteen of het bij je past.
           </p>
 
           <h2 className="text-xl font-semibold pt-2">Leslocaties en -tijden</h2>
