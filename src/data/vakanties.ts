@@ -27,12 +27,21 @@ export const VAKANTIES: Vakantie[] = [
   { naam: 'Kerstvakantie', van: '2026-12-23', tot: '2026-12-30', locatie: 'OUD_VOSSEMEER' },
 
   // ── 2027 (schooljaar 2026-2027) ──
+  // Sluitingsdata zoals eind 2026 aan de locaties doorgegeven (mail De Knotwilg
+  // 22-12-2026, mail Arno/Vossenkuil 23-12-2026) — voorlopig, bij definitieve
+  // data opnieuw opnemen. OV-woensdag 10-2 staat als handmatig roosterblok.
   { naam: 'Carnavalsvakantie', van: '2027-02-12', tot: '2027-02-12', locatie: 'BEIDE' },
-  { naam: 'Meivakantie', van: '2027-05-05', tot: '2027-05-05', locatie: 'BEIDE' },
-  { naam: 'Zomervakantie', van: '2027-07-05', tot: '2027-08-17', locatie: 'BEIDE' },
+  { naam: 'Goede Vrijdag', van: '2027-03-26', tot: '2027-03-26', locatie: 'STEENBERGEN' },
+  { naam: 'Meivakantie', van: '2027-04-28', tot: '2027-05-05', locatie: 'OUD_VOSSEMEER' },
+  { naam: 'Meivakantie', van: '2027-04-30', tot: '2027-05-07', locatie: 'STEENBERGEN' },
+  { naam: 'Zomervakantie', van: '2027-07-23', tot: '2027-09-03', locatie: 'STEENBERGEN' },
+  { naam: 'Zomervakantie', van: '2027-07-28', tot: '2027-09-01', locatie: 'OUD_VOSSEMEER' },
   // ── schooljaar 2027-2028 (Noord: herfst 16-24 okt, kerst 25 dec t/m 9 jan,
   //    voorjaar 19-27 feb, mei 29 apr t/m 7 mei, zomer 15 jul t/m 27 aug) ──
-  { naam: 'Herfstvakantie', van: '2027-10-18', tot: '2027-10-22', locatie: 'BEIDE' },
+  // Herfst bereik doorgetrokken t/m de extra zaal-sluitdagen uit dezelfde mails
+  // (Steenbergen vr 29-12..., OV wo 27-10-2027).
+  { naam: 'Herfstvakantie', van: '2027-10-18', tot: '2027-10-29', locatie: 'STEENBERGEN' },
+  { naam: 'Herfstvakantie', van: '2027-10-18', tot: '2027-10-27', locatie: 'OUD_VOSSEMEER' },
   // Kerst doorgetrokken t/m de eerste lesweken van januari: oud & nieuw vallen
   // anders per ongeluk WÉL op een lesdag (zie Nieuwjaar-lesdag 1-1-2027 die
   // handmatig weggehaald moest worden).
