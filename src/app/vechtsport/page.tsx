@@ -6,6 +6,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { scheduleInfo } from '@/data/schedule'
+import { LOKALE_PLAATSEN } from '@/data/regio-seo'
 
 export const dynamic = 'force-static'
 
@@ -49,7 +50,11 @@ const FAQ = [
   },
   {
     q: 'Kan ik als volwassene nog beginnen met vechtsport?',
-    a: 'Ja. De algemene training op woensdag (19:00-20:00, Dorpshuis De Vossenkuil in Oud-Vossemeer) is voor alle leeftijden vanaf 13 jaar, dus ook voor beginnende volwassenen. Iedereen mag 3 gratis proeflessen volgen — meedoen in een joggingbroek en trui is de eerste maand gewoon toegestaan.',
+    a: 'Ja. De algemene training op woensdag (19:00-20:00, Dorpshuis De Vossenkuil in Oud-Vossemeer) is voor alle leeftijden en dus ook voor beginnende volwassenen. Iedereen mag 3 gratis proeflessen volgen — meedoen in een joggingbroek en trui is de eerste maand gewoon toegestaan.',
+  },
+  {
+    q: 'Is vechtsport ook iets voor vrouwen?',
+    a: 'Zeker. Vrouwen trainen bij Judoclub Michigami gewoon mee in de algemene training van woensdagavond, en wie er nog nooit aan begon hoeft geen enkele verwachting te hebben: iedereen begint bij de basis. Juist voor vrouwen is judo een sterke keuze als zelfverdediging: je leert omgaan met grijpen en duwen, je evenwicht bewaren en vallen als het toch misgaat — alles eerst onder begeleiding, daarna in vrijworpen.',
   },
   {
     q: 'Leert judo mij of mijn kind zelfverdediging?',
@@ -81,7 +86,7 @@ export default function VechtsportPage() {
   return (
     <main className="min-h-screen bg-[#f5f5f0] text-[#2a2a2a]">
       {jsonLd.map((s, i) => (
-        <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(s) }} />
+        <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(s).replace(/</g, '\\u003c') }} />
       ))}
       <div className="mx-auto max-w-3xl px-5 py-12 sm:py-16">
         <nav className="mb-8 text-sm opacity-70" aria-label="Kruimelpad">
@@ -97,7 +102,7 @@ export default function VechtsportPage() {
 
         <div className="mt-8 space-y-4 leading-relaxed">
           <p>
-            Iedereen die in de regio zoekt naar een vechtsport — voor zichzelf of voor de kinderen —
+            Iedereen die in de buurt zoekt naar een vechtsport — voor zichzelf of voor de kinderen —
             vindt bij Judoclub Michigami in Steenbergen een thuisbasis. Vanuit Halsteren, Bergen op Zoom,
             Tholen, Kruisland en Dinteloord ben je in tien tot twintig minuten in een van onze twee
             sporthallen. Wij zijn geen kickboksstudio of sportschool met contracten: het is een
@@ -107,9 +112,9 @@ export default function VechtsportPage() {
 
           <h2 className="text-xl font-semibold pt-2">Waarom judo als vechtsport?</h2>
           <p>
-            Judo is de enige vechtsport die zonder slaan en schoppen werkt. Je wint door je tegenstander
-            te werpen, te fixeren of tot opgave te dwingen met een houdgreep. Daardoor leert je kind vechten
-            zonder risico op klappen, en leert het als allereerst de belangrijkste vaardigheid van elke
+            Judo werkt — in tegenstelling tot karate of kickboksen — zonder slaan en schoppen. Je wint door je
+            tegenstander te werpen, te fixeren of tot opgave te dwingen met een houdgreep. Daardoor leert je kind
+            vechten zonder risico op klappen, en leert het als allereerst de belangrijkste vaardigheid van elke
             vechtsport: vallen. Bij ons bouw je dat stap voor stap op volgens het officiële Kyu/Dan-systeem —
             van witte band tot zwarte band — met examens en diploma's die op onze site verifieerbaar zijn.
           </p>
@@ -124,9 +129,9 @@ export default function VechtsportPage() {
 
           <h2 className="text-xl font-semibold pt-2">Vechtsport voor volwassenen</h2>
           <p>
-            Op woensdagavond (19:00-20:00) is er de algemene training voor alle leeftijden vanaf 13 jaar in
+            Op woensdagavond (19:00-20:00) is er de algemene training voor alle leeftijden in
             Dorpshuis De Vossenkuil, Bou Kooijmanstraat 48 in Oud-Vossemeer. Daar trainen beginners naast
-            ervaren judoka's, en wie op zijn veertig voor het eerst op de mat staat is geen uitzondering maar
+            ervaren judoka's, en wie pas op latere leeftijd voor het eerst op de mat staat is geen uitzondering maar
             regel. Volwassen leden uit de hele regio, van Steenbergen tot Bergen op Zoom, maken van de
             woensdagavond hun vaste sportavond.
           </p>
@@ -178,12 +183,11 @@ export default function VechtsportPage() {
 
           <h2 className="text-xl font-semibold pt-8">Judo en vechtsport in de regio</h2>
           <p className="flex flex-wrap gap-x-4 gap-y-1">
-            <Link href="/judo/halsteren" className="underline decoration-[#a90000] underline-offset-4">Vechtsport Halsteren</Link>
-            <Link href="/judo/tholen" className="underline decoration-[#a90000] underline-offset-4">Vechtsport Tholen</Link>
-            <Link href="/judo/bergen-op-zoom" className="underline decoration-[#a90000] underline-offset-4">Vechtsport Bergen op Zoom</Link>
-            <Link href="/judo/kruisland" className="underline decoration-[#a90000] underline-offset-4">Vechtsport Kruisland</Link>
-            <Link href="/judo/dinteloord" className="underline decoration-[#a90000] underline-offset-4">Vechtsport Dinteloord</Link>
-            <Link href="/judo/nieuw-vossemeer" className="underline decoration-[#a90000] underline-offset-4">Vechtsport Nieuw-Vossemeer</Link>
+            {LOKALE_PLAATSEN.map(p => (
+              <Link key={p.slug} href={`/judo/${p.slug}`} className="underline decoration-[#a90000] underline-offset-4">
+                Vechtsport {p.naam}
+              </Link>
+            ))}
           </p>
 
           <p className="pt-8 text-xs opacity-70">
