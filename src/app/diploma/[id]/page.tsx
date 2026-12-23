@@ -7,6 +7,12 @@ import DiplomaNaamFitter from '@/components/diploma/DiplomaNaamFitter'
 import PrintKnop from '@/components/diploma/PrintKnop'
 import { BAND_DESIGN } from '@/lib/diploma-replica-data'
 import { diplomaPlaats } from '@/app/print/diploma/[attempt]/page'
+import type { Metadata } from 'next'
+
+export const metadata: Metadata = {
+  title: 'Diploma — Judoclub Michigami',
+  robots: { index: false, follow: false },
+}
 
 export const dynamic = 'force-dynamic'
 

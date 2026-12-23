@@ -6,6 +6,7 @@ import { LangProviderShell } from '@/components/LangProviderShell'
 export const metadata: Metadata = {
   title: 'Diploma Verifiëren - Judoclub Michigami',
   description: 'Controleer de authenticiteit van een diploma via de verificatiecode of QR-code',
+  alternates: { canonical: 'https://judoclubmichigami.nl/diploma/verifieren' },
 }
 
 export const dynamic = 'force-dynamic'

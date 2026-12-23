@@ -144,10 +144,10 @@ export const metadata: Metadata = {
     locale: "nl_NL",
     images: [
       {
-        url: "https://judoclubmichigami.nl/logo.png",
+        url: "https://judoclubmichigami.nl/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Judoclub Michigami Steenbergen",
+        alt: "Judoclub Michigami — judo in Steenbergen en Oud-Vossemeer",
       },
     ],
   },
@@ -155,7 +155,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Judoclub Michigami Steenbergen - Judo voor Jong en Oud",
     description: "Judo voor jong en oud, voor beginners en gevorderden - recreatief of prestatiegericht.",
-    images: ["https://judoclubmichigami.nl/logo.png"],
+    images: ["https://judoclubmichigami.nl/og-image.png"],
   },
   robots: {
     index: true,

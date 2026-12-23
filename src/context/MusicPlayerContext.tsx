@@ -69,6 +69,8 @@ const DEFAULT_VOLUME = 0.85;
 
 export function MusicPlayerProvider({ children }: { children: React.ReactNode }) {
   const audioRef = useRef<HTMLAudioElement | null>(null);
+  // Autoplay src die pas bij eerste interactie op het element gezet wordt.
+  const pendingSrcRef = useRef<string | null>(null);
 
   const [album, setAlbum] = useState<MusicAlbum | null>(null);
   const [queue, setQueue] = useState<MusicTrack[]>([]);
@@ -148,12 +150,20 @@ export function MusicPlayerProvider({ children }: { children: React.ReactNode })
     audio.addEventListener('ended', onEnd);
 
     // Autostart: clubalbum bij het openen van de site.
+    // SEO/perf: ZONDER user-gesture blokkeert de browser autoplay sowieso,
+    // dus het mp3-tje (2-5 MB) pas laden na de eerste interactie — anders
+    // vecht de download met de hero-afbeelding om de LCP (nov-baseline 24,9 s).
     const startAlbum = MUSIC_ALBUMS.find(a => a.id === AUTOSTART_ALBUM_ID) ?? MUSIC_ALBUMS[0];
     setAlbum(startAlbum);
     setQueue(startAlbum.tracks);
     setQueuePos(0);
-    if (startAlbum.tracks.length > 0) {
-      audio.src = window.location.origin + startAlbum.tracks[0].src;
+    const firstTrack = startAlbum.tracks[0];
+    if (firstTrack) {
+      pendingSrcRef.current = window.location.origin + firstTrack.src;
+    }
+    if (firstTrack && navigator.userActivation?.hasBeenActive) {
+      audio.src = pendingSrcRef.current!;
+      pendingSrcRef.current = null;
       audio
         .play()
         .then(() => {
@@ -164,6 +174,8 @@ export function MusicPlayerProvider({ children }: { children: React.ReactNode })
           setPlaying(false);
           setAutoplayPending(true);
         });
+    } else {
+      setAutoplayPending(true);
     }
 
     return () => {
@@ -182,6 +194,11 @@ export function MusicPlayerProvider({ children }: { children: React.ReactNode })
     const tryStart = () => {
       const audio = audioRef.current;
       if (!audio) return;
+      if (!audio.src && pendingSrcRef.current) {
+        audio.src = pendingSrcRef.current;
+        pendingSrcRef.current = null;
+      }
+      if (!audio.src) return;
       audio
         .play()
         .then(() => {

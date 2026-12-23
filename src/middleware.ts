@@ -13,6 +13,16 @@ const PUBLIC_ADMIN_ROUTES: string[] = []
 export async function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl
 
+  // SEO: www → apex (301). Zonder deze redirect bestaan www en apex beide als
+  // 200-pagina (duplicate content, twee indexen).
+  const host = request.headers.get('host') || ''
+  if (host === 'www.judoclubmichigami.nl') {
+    const url = request.nextUrl.clone()
+    url.host = 'judoclubmichigami.nl'
+    url.hostname = 'judoclubmichigami.nl'
+    return NextResponse.redirect(url, 308)
+  }
+
   // SEO: oude Weebly .html-pagina's (toernooi-/nieuwsberichten) → nieuwssectie.
   // Google-verificatiebestanden (google*.html) blijven onaangeroerd.
   if (pathname.endsWith('.html') && !pathname.startsWith('/google')) {
@@ -61,5 +71,10 @@ export async function middleware(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ['/admin/:path*', '/((?!google)[^/]*\\.html)'],
+  matcher: [
+    '/admin/:path*',
+    '/((?!google)[^/]*\\.html)',
+    // alles zonder bestandsextensie (nodig voor de www→apex-redirect op pagina-URL's)
+    '/((?!_next/|api/|.*\\.[^/]+$).*)',
+  ],
 }

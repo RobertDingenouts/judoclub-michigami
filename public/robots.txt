@@ -1,6 +1,16 @@
 # *
 User-agent: *
 Allow: /
+Allow: /diploma/verifieren
+Disallow: /admin
+Disallow: /leden
+Disallow: /print
+Disallow: /api
+Disallow: /signin
+Disallow: /signup
+Disallow: /wachtwoord-reset
+Disallow: /toestemming
+Disallow: /diploma/
 
 # Host
 Host: https://judoclubmichigami.nl

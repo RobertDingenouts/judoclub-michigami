@@ -4,6 +4,9 @@ import { isAdmin } from '@/lib/auth'
 import { redirect } from 'next/navigation'
 import { AdminMobileNav } from './AdminMobileNav'
 import { AdminSidebar } from './AdminSidebar'
+import type { Metadata } from 'next'
+
+export const metadata: Metadata = { robots: { index: false, follow: false } }
 
 export const dynamic = 'force-dynamic'
 

@@ -10,9 +10,9 @@ export function JsonLd() {
     alternateName: ["Judoclub Michigami", "Michigami"],
     url: "https://judoclubmichigami.nl",
     logo: "https://judoclubmichigami.nl/logo.png",
-    image: "https://judoclubmichigami.nl/logo.png",
+    image: "https://judoclubmichigami.nl/og-image.png",
     description:
-      "Judo voor jong en oud, voor beginners en gevorderden - recreatief of prestatiegericht. Opgericht in 1993.",
+      "Judoclub Michigami: judo in Steenbergen en Oud-Vossemeer voor kinderen vanaf 6 jaar, jongeren en volwassenen. 3 gratis proeflessen. Opgericht in 1993.",
     foundingDate: "1993",
     sports: ["Judo"],
     address: {
@@ -35,16 +35,20 @@ export function JsonLd() {
           addressRegion: "Noord-Brabant",
           addressCountry: "NL",
         },
+        geo: { "@type": "GeoCoordinates", latitude: 51.5818308, longitude: 4.3250057 },
       },
       {
         "@type": "Place",
-        name: "De Vossenkuil",
+        name: "Dorpshuis De Vossenkuil",
         address: {
           "@type": "PostalAddress",
+          streetAddress: "Bou Kooijmanstraat 48",
           addressLocality: "Oud-Vossemeer",
+          postalCode: "4698 AM",
           addressRegion: "Noord-Brabant",
           addressCountry: "NL",
         },
+        geo: { "@type": "GeoCoordinates", latitude: 51.5697563, longitude: 4.1968939 },
       },
     ],
     areaServed: [
