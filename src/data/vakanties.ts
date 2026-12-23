@@ -36,19 +36,25 @@ export const VAKANTIES: Vakantie[] = [
   { naam: 'Meivakantie', van: '2027-04-30', tot: '2027-05-07', locatie: 'STEENBERGEN' },
   { naam: 'Zomervakantie', van: '2027-07-23', tot: '2027-09-03', locatie: 'STEENBERGEN' },
   { naam: 'Zomervakantie', van: '2027-07-28', tot: '2027-09-01', locatie: 'OUD_VOSSEMEER' },
-  // ── schooljaar 2027-2028 (Noord: herfst 16-24 okt, kerst 25 dec t/m 9 jan,
-  //    voorjaar 19-27 feb, mei 29 apr t/m 7 mei, zomer 15 jul t/m 27 aug) ──
-  // Herfst bereik doorgetrokken t/m de extra zaal-sluitdagen uit dezelfde mails
-  // (Steenbergen vr 29-12..., OV wo 27-10-2027).
-  { naam: 'Herfstvakantie', van: '2027-10-18', tot: '2027-10-29', locatie: 'STEENBERGEN' },
-  { naam: 'Herfstvakantie', van: '2027-10-18', tot: '2027-10-27', locatie: 'OUD_VOSSEMEER' },
+  // ── schooljaar 2027-2028 (ZUID — Brabant: herfst 23-31 okt 2027, kerst 25 dec
+  //    t/m 9 jan 2028, voorjaar 26 feb t/m 5 mrt 2028, mei 29 apr t/m 7 mei 2028,
+  //    zomer 22 jul t/m 3 sep 2028; rijksoverheid 2026-12) ──
+  // Herfst = de Zuid-vakantieweken: OV wo 27-10, STB vr 29-10. (Oudere versie
+  // van dit bestand stond per ongeluk op het NOORD-rooster: 18 t/m 22 okt is
+  // hier dus gewone lesweek — mail locaties eind 2026 bevestigt 27/29.)
+  { naam: 'Herfstvakantie', van: '2027-10-29', tot: '2027-10-29', locatie: 'STEENBERGEN' },
+  { naam: 'Herfstvakantie', van: '2027-10-27', tot: '2027-10-27', locatie: 'OUD_VOSSEMEER' },
   // Kerst doorgetrokken t/m de eerste lesweken van januari: oud & nieuw vallen
   // anders per ongeluk WÉL op een lesdag (zie Nieuwjaar-lesdag 1-1-2027 die
   // handmatig weggehaald moest worden).
   { naam: 'Kerstvakantie', van: '2027-12-20', tot: '2028-01-07', locatie: 'BEIDE' },
+  // Carnaval 2028 = clubpatroon: één dag, vrijdag van het carnavalsweekend
+  // (valt in de Zuid-voorjaarsvakantie 26 feb t/m 5 mrt).
   { naam: 'Carnavalsvakantie', van: '2028-03-03', tot: '2028-03-03', locatie: 'BEIDE' },
+  // Mei 2028 Zuid (29 apr t/m 7 mei): lesdagen wo 3-5 + vr 5-5.
   { naam: 'Meivakantie', van: '2028-05-03', tot: '2028-05-05', locatie: 'BEIDE' },
-  { naam: 'Zomervakantie', van: '2028-07-19', tot: '2028-08-25', locatie: 'BEIDE' },
+  // Zomer 2028 Zuid (22 jul t/m 3 sep): eerste lesdag in de vakantie is wo 26-7.
+  { naam: 'Zomervakantie', van: '2028-07-26', tot: '2028-09-01', locatie: 'BEIDE' },
 ]
 
 /** Groep → locatie, afgeleid van het weekrooster (src/data/schedule.ts).
