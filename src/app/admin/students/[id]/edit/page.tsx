@@ -186,8 +186,28 @@ export default function StudentEditPage({ params }: { params: Promise<{ id: stri
         setError(data.error || 'Fout bij opslaan')
         return
       }
+      // Clubstatus/stopdatum: laat de bijbehorende semriek (actief t/m stopdatum,
+      // stopdatum wissen bij terugkeer uit archief, contributieperiodes na
+      // uitschrijving vervallen) over de member-status API lopen — alleen bij een
+      // échte wijziging, want die route heeft ook betaalfolgen.
+      const prevStatus = student.clubStatus
+      const prevLeave = student.leaveDate ? new Date(student.leaveDate).toISOString().split('T')[0] : ''
+      const newStatus = body.clubStatus || prevStatus
+      const newLeave = (formData.get('leaveDate') as string) || ''
+      if (newStatus !== prevStatus || newLeave !== prevLeave) {
+        await fetch('/api/admin2/member-status', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            memberId: student.id,
+            clubStatus: newStatus,
+            leaveDate: newStatus === 'GESTOPT' ? (newLeave || undefined) : undefined,
+          }),
+        })
+      }
       setSuccess(true)
       setStudent(data.member)
+      router.refresh()
     } catch {
       setError('Fout bij opslaan student')
     } finally {
@@ -316,6 +336,8 @@ export default function StudentEditPage({ params }: { params: Promise<{ id: stri
                 <option value="GESTOPT">Gestopt</option>
               </select>
             </div>
+            <FormField label="Gestopt per" name="leaveDate" type="date" defaultValue={student.leaveDate ? new Date(student.leaveDate).toISOString().split('T')[0] : ''} />
+            <p className="sm:col-span-2 -mt-2 text-xs text-gray-400">Stopdatum hoort bij status ‘Gestopt’: toekomstige datum = nog actief t/m die dag, daarna automatisch archief. Bij terugkeer naar een andere status wordt het stopdatum gewist.</p>
             <div>
               <label className="mb-1.5 block text-sm font-medium text-gray-700">Trainingslocatie</label>
               <select

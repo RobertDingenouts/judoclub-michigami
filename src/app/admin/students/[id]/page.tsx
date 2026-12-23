@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { redirect } from 'next/navigation'
 import { BELT_LABELS_NL, BELT_COLORS, LOCATION_LABELS_NL } from '@/lib/student-progress-types'
 import { GROEP_LABEL, STATUS_INFO } from '@/lib/admin2'
+import { StopdatumEditor } from './StopdatumEditor'
 import type { BeltLevel, ExamStatus } from '@prisma/client'
 
 export const dynamic = 'force-dynamic'
@@ -111,7 +112,11 @@ export default async function StudentDetailPage({
             <DetailRow label="Geslacht" value={member.gender || '-'} />
             <DetailRow label="Groep" value={member.primaryGroup ? (GROEP_LABEL[member.primaryGroup as keyof typeof GROEP_LABEL] ?? member.primaryGroup) : '-'} />
             <DetailRow label="Clubstatus" value={member.clubStatus} />
-            {member.leaveDate && <DetailRow label="Gestopt per" value={new Date(member.leaveDate).toLocaleDateString('nl-NL')} />}
+            <StopdatumEditor
+              memberId={member.id}
+              clubStatus={member.clubStatus}
+              leaveDate={member.leaveDate ? member.leaveDate.toISOString() : null}
+            />
             {member.remarks && <DetailRow label="Opmerkingen" value={member.remarks} />}
           </div>
         </div>
